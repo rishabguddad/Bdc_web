@@ -4,18 +4,20 @@ A modern web application for BDC data management and export functionality.
 
 ## 🚀 Quick Start
 
-After pulling from Gerrit, simply run one of these commands:
+After pulling from the repository, simply run one of these commands:
 
 ### Windows
 ```bash
 python setup.py
 # Then double-click: run_backend.bat
+# For frontend: double-click run_frontend.bat
 ```
 
 ### Linux/Mac
 ```bash
 python3 setup.py
 # Then run: ./run_backend.sh
+# For frontend: ./run_frontend.sh
 ```
 
 ## 📋 Prerequisites
@@ -65,6 +67,7 @@ python3 setup.py
 
 Once running, the application will be available at:
 
+- **Frontend**: http://localhost:5173
 - **API**: http://localhost:8000
 - **Documentation**: http://localhost:8000/docs
 - **Health Check**: http://localhost:8000/healthz
@@ -94,7 +97,7 @@ BDC Dynamic Web App/
 ## 🛠️ Development
 
 - **Backend**: FastAPI with PostgreSQL
-- **Frontend**: React + Material UI (coming soon)
+- **Frontend**: React + Material UI + Vite
 - **Database**: PostgreSQL 15+ with optimized connection pooling
 
 ## 📞 Support
@@ -103,4 +106,4 @@ For issues or questions, contact the DB team.
 
 ---
 
-**Note**: This project uses Gerrit for version control. Follow your organization's Gerrit workflow for code reviews and deployments.
+**Note**: This project uses Git for version control. Follow standard Git workflow for code reviews and deployments.

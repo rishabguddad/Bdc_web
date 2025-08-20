@@ -7,7 +7,7 @@ venv/
 # Environment variables
 .env
 *.env
-config.env
+# config.env - Keep this file for setup
 
 # Build outputs
 dist/
